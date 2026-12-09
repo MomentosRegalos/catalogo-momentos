@@ -55,5 +55,53 @@ const kits = [
     "descripcion": "Sombrero, taza de vidrio con plato de bambú grabado, cafetera francesa con émbolo, tapa y mango de bambú e individual grabado.",
     "frase": "Un instante para disfrutar de un buen café.",
     "visible": true
+  },
+  {
+    "nombre": "Momento para Soñar",
+    "precio": null,
+    "imagen": "sonar.jpg",
+    "descripcion": "Camisón o pijama a elección, presentado en cajita, listo para regalar.",
+    "frase": "Para descansar y soñar bonito.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento Ritual",
+    "precio": null,
+    "imagen": "ritual.jpg",
+    "descripcion": "Cepillo masajeador, rodillo de jade, piedra gua sha y vincha.",
+    "frase": "Un momento para cuidarte.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento Esencial",
+    "precio": null,
+    "imagen": "esencial.jpg",
+    "descripcion": "Piedra depilatoria y depiladora facial.",
+    "frase": "Pequeños detalles para tu cuidado personal.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento Para Mí",
+    "precio": null,
+    "imagen": "para-mi.jpg",
+    "descripcion": "Pijama, vincha, piedra depilatoria y masajeador.",
+    "frase": "Un regalo para disfrutar de vos misma.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento Inspiración",
+    "precio": null,
+    "imagen": "inspiracion.jpg",
+    "descripcion": "Pijama, taza frío/calor, libreta y lapicera.",
+    "frase": "Un espacio para tus ideas y sueños.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento Aventura",
+    "precio": null,
+    "imagen": "aventura.jpg",
+    "descripcion": "Pijama, antifaz de gel, alhajero, set de manicura y organizador de viaje.",
+    "frase": "Para disfrutar cada nueva aventura.",
+    "visible": true
   }
 ];
