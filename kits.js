@@ -3,7 +3,15 @@ const kits = [
   {
     "nombre": "Momento con Estilo",
     "precio": null,
-    "imagen": "estilo.jpg",
+    "imagen": "estilo.png",
+    "descripcion": "Vaso de whisky giratorio con base de madera, 4 hielos de acero reutilizables con pinza e individual grabado de Momentos.",
+    "frase": "Un instante para disfrutar con estilo.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento con Estilo De Luxe",
+    "precio": null,
+    "imagen": "estilo-de-luxe.png",
     "descripcion": "Sombrero, vaso de whisky giratorio con base de madera y 4 hielos de acero reutilizables con pinza.",
     "frase": "Para disfrutar con personalidad y estilo.",
     "visible": true
@@ -54,6 +62,14 @@ const kits = [
     "imagen": "imaginar.webp",
     "descripcion": "Pijama infantil de algodón, pizarra luminosa LED de 20 × 20 cm con conexión USB, 6 tarjetas con 12 diseños, 6 marcadores de colores y paño de limpieza.",
     "frase": "Un kit para dibujar, crear e imaginar sin límites.",
+    "visible": true
+  },
+  {
+    "nombre": "Momento de Pintar",
+    "precio": null,
+    "imagen": "pintar.webp",
+    "descripcion": "Pijama infantil a elección (luminoso o coquette), individual de hule para pintar, paleta de acuarelas con pinceles y 4 figuras de yeso para pintar.",
+    "frase": "Un momento lleno de color y creatividad.",
     "visible": true
   },
   {
