@@ -2,7 +2,7 @@
 const kits = [
   {
     "nombre": "Momento con Estilo",
-    "precio": 43.000,
+    "precio": 43000,
     "imagen": "estilo.png",
     "descripcion": "Vaso de whisky giratorio con base de madera, 4 hielos de acero reutilizables con pinza e individual grabado de Momentos.",
     "frase": "Un instante para disfrutar con estilo.",
@@ -10,7 +10,7 @@ const kits = [
   },
   {
     "nombre": "Momento con Estilo De Luxe",
-    "precio": null,
+    "precio": 60000,
     "imagen": "estilo-de-luxe.png",
     "descripcion": "Sombrero, vaso de whisky giratorio con base de madera y 4 hielos de acero reutilizables con pinza.",
     "frase": "Para disfrutar con personalidad y estilo.",
@@ -18,7 +18,7 @@ const kits = [
   },
   {
     "nombre": "Momento de Limonada",
-    "precio": null,
+    "precio": 65000,
     "imagen": "limonada.jpg",
     "descripcion": "Jarra de vidrio de 1,3 L con tapa de acero, 4 vasos estriados y camino de tusor con guipur.",
     "frase": "Una propuesta fresca para compartir.",
@@ -26,7 +26,7 @@ const kits = [
   },
   {
     "nombre": "Momento de Té",
-    "precio": null,
+    "precio": 48000,
     "imagen": "te.jpg",
     "descripcion": "Tetera con tapa e infusor de acero inoxidable, dos vasos de doble pared e individual.",
     "frase": "Una pausa en buena compañía.",
@@ -34,7 +34,7 @@ const kits = [
   },
   {
     "nombre": "Momento Descanso",
-    "precio": null,
+    "precio": 37000,
     "imagen": "descanso.jpg",
     "descripcion": "Pijama, botella de noche de vidrio labrado con vaso e individual grabado.",
     "frase": "La tranquilidad de disfrutar en casa.",
@@ -42,7 +42,7 @@ const kits = [
   },
   {
     "nombre": "Momento Entre Hilos",
-    "precio": null,
+    "precio": 35000,
     "imagen": "hilos.jpg",
     "descripcion": "Pijama infantil y kit de bordado con bastidor, tela con patrón, hilos, agujas e instrucciones.",
     "frase": "Entre sueños y puntadas.",
@@ -50,7 +50,7 @@ const kits = [
   },
   {
     "nombre": "Momento Creativo",
-    "precio": null,
+    "precio": 38000,
     "imagen": "creativo.jpg",
     "descripcion": "Pijama infantil, taza de cerámica para dibujar, 12 marcadores acrílicos e individual con dibujos para pintar.",
     "frase": "Para dejar volar la imaginación.",
@@ -74,7 +74,7 @@ const kits = [
   },
   {
     "nombre": "Momento de Pausa",
-    "precio": null,
+    "precio": 64000,
     "imagen": "pausa.jpg",
     "descripcion": "Sombrero, taza de vidrio con plato de bambú grabado, cafetera francesa con émbolo, tapa y mango de bambú e individual grabado.",
     "frase": "Un instante para disfrutar de un buen café.",
@@ -82,7 +82,7 @@ const kits = [
   },
   {
     "nombre": "Momento para Soñar",
-    "precio": null,
+    "precio": 20000,
     "imagen": "sonar.jpg",
     "descripcion": "Camisón o pijama a elección, presentado en cajita, listo para regalar.",
     "frase": "Para descansar y soñar bonito.",
@@ -90,7 +90,7 @@ const kits = [
   },
   {
     "nombre": "Momento Ritual",
-    "precio": null,
+    "precio": 24500,
     "imagen": "ritual.jpg",
     "descripcion": "Cepillo masajeador, rodillo de jade, piedra gua sha y vincha.",
     "frase": "Un momento para cuidarte.",
@@ -98,7 +98,7 @@ const kits = [
   },
   {
     "nombre": "Momento Esencial",
-    "precio": null,
+    "precio": 33000,
     "imagen": "esencial.jpg",
     "descripcion": "Piedra depilatoria y depiladora facial.",
     "frase": "Pequeños detalles para tu cuidado personal.",
@@ -106,7 +106,7 @@ const kits = [
   },
   {
     "nombre": "Momento Para Mí",
-    "precio": null,
+    "precio": 34500,
     "imagen": "para-mi.jpg",
     "descripcion": "Pijama, vincha, piedra depilatoria y masajeador.",
     "frase": "Un regalo para disfrutar de vos misma.",
@@ -114,7 +114,7 @@ const kits = [
   },
   {
     "nombre": "Momento Inspiración",
-    "precio": null,
+    "precio": 38500,
     "imagen": "inspiracion.jpg",
     "descripcion": "Pijama, taza frío/calor, libreta y lapicera.",
     "frase": "Un espacio para tus ideas y sueños.",
@@ -122,7 +122,7 @@ const kits = [
   },
   {
     "nombre": "Momento Aventura",
-    "precio": null,
+    "precio": 49500,
     "imagen": "aventura.jpg",
     "descripcion": "Pijama, antifaz de gel, alhajero, set de manicura y organizador de viaje.",
     "frase": "Para disfrutar cada nueva aventura.",
