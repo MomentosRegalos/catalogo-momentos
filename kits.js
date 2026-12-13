@@ -2,7 +2,7 @@
 const kits = [
   {
     "nombre": "Momento con Estilo",
-    "precio": "$43.000",
+    "precio": $43000,
     "imagen": "estilo.png",
     "descripcion": "Vaso de whisky giratorio con base de madera, 4 hielos de acero reutilizables con pinza e individual grabado de Momentos.",
     "frase": "Un instante para disfrutar con estilo.",
