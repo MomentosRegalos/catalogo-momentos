@@ -58,7 +58,7 @@ const kits = [
   },
   {
     "nombre": "Momento de Imaginar",
-    "precio": null,
+    "precio": 45000,
     "imagen": "imaginar.webp",
     "descripcion": "Pijama infantil de algodón, pizarra luminosa LED de 20 × 20 cm con conexión USB, 6 tarjetas con 12 diseños, 6 marcadores de colores y paño de limpieza.",
     "frase": "Un kit para dibujar, crear e imaginar sin límites.",
