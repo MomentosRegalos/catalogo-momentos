@@ -6,7 +6,11 @@ const kits = [
     "imagen": "estilo.png",
     "descripcion": "Vaso de whisky giratorio con base de madera, 4 hielos de acero reutilizables con pinza e individual grabado de Momentos.",
     "frase": "Un instante para disfrutar con estilo.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "el",
+      "ella"
+    ]
   },
   {
     "nombre": "Momento con Estilo De Luxe",
@@ -14,7 +18,11 @@ const kits = [
     "imagen": "estilo-de-luxe.png",
     "descripcion": "Sombrero, vaso de whisky giratorio con base de madera y 4 hielos de acero reutilizables con pinza.",
     "frase": "Para disfrutar con personalidad y estilo.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "el",
+      "ella"
+    ]
   },
   {
     "nombre": "Momento de Limonada",
@@ -22,7 +30,10 @@ const kits = [
     "imagen": "limonada.jpg",
     "descripcion": "Jarra de vidrio de 1,3 L con tapa de acero, 4 vasos estriados y camino de tusor con guipur.",
     "frase": "Una propuesta fresca para compartir.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "compartir"
+    ]
   },
   {
     "nombre": "Momento de Té",
@@ -30,7 +41,12 @@ const kits = [
     "imagen": "te.jpg",
     "descripcion": "Tetera con tapa e infusor de acero inoxidable, dos vasos de doble pared e individual.",
     "frase": "Una pausa en buena compañía.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "compartir",
+      "ella",
+      "el"
+    ]
   },
   {
     "nombre": "Momento Descanso",
@@ -38,7 +54,10 @@ const kits = [
     "imagen": "descanso.jpg",
     "descripcion": "Pijama, botella de noche de vidrio labrado con vaso e individual grabado.",
     "frase": "La tranquilidad de disfrutar en casa.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   },
   {
     "nombre": "Momento Entre Hilos",
@@ -46,7 +65,10 @@ const kits = [
     "imagen": "hilos.jpg",
     "descripcion": "Pijama infantil y kit de bordado con bastidor, tela con patrón, hilos, agujas e instrucciones.",
     "frase": "Entre sueños y puntadas.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "peques"
+    ]
   },
   {
     "nombre": "Momento Creativo",
@@ -54,7 +76,10 @@ const kits = [
     "imagen": "creativo.jpg",
     "descripcion": "Pijama infantil, taza de cerámica para dibujar, 12 marcadores acrílicos e individual con dibujos para pintar.",
     "frase": "Para dejar volar la imaginación.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "peques"
+    ]
   },
   {
     "nombre": "Momento de Imaginar",
@@ -62,7 +87,10 @@ const kits = [
     "imagen": "imaginar.webp",
     "descripcion": "Pijama infantil de algodón, pizarra luminosa LED de 20 × 20 cm con conexión USB, 6 tarjetas con 12 diseños, 6 marcadores de colores y paño de limpieza.",
     "frase": "Un kit para dibujar, crear e imaginar sin límites.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "peques"
+    ]
   },
   {
     "nombre": "Momento de Pintar",
@@ -70,7 +98,10 @@ const kits = [
     "imagen": "pintar.webp",
     "descripcion": "Pijama infantil a elección (luminoso o coquette), individual de hule para pintar, paleta de acuarelas con pinceles y 4 figuras de yeso para pintar.",
     "frase": "Un momento lleno de color y creatividad.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "peques"
+    ]
   },
   {
     "nombre": "Momento de Pausa",
@@ -78,7 +109,11 @@ const kits = [
     "imagen": "pausa.jpg",
     "descripcion": "Sombrero, taza de vidrio con plato de bambú grabado, cafetera francesa con émbolo, tapa y mango de bambú e individual grabado.",
     "frase": "Un instante para disfrutar de un buen café.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "el",
+      "ella"
+    ]
   },
   {
     "nombre": "Momento para Soñar",
@@ -86,7 +121,10 @@ const kits = [
     "imagen": "sonar.jpg",
     "descripcion": "Camisón o pijama a elección, presentado en cajita, listo para regalar.",
     "frase": "Para descansar y soñar bonito.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   },
   {
     "nombre": "Momento Ritual",
@@ -94,7 +132,10 @@ const kits = [
     "imagen": "ritual.jpg",
     "descripcion": "Cepillo masajeador, rodillo de jade, piedra gua sha y vincha.",
     "frase": "Un momento para cuidarte.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   },
   {
     "nombre": "Momento Esencial",
@@ -102,7 +143,10 @@ const kits = [
     "imagen": "esencial.jpg",
     "descripcion": "Piedra depilatoria y depiladora facial.",
     "frase": "Pequeños detalles para tu cuidado personal.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   },
   {
     "nombre": "Momento Para Mí",
@@ -110,7 +154,10 @@ const kits = [
     "imagen": "para-mi.jpg",
     "descripcion": "Pijama, vincha, piedra depilatoria y masajeador.",
     "frase": "Un regalo para disfrutar de vos misma.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   },
   {
     "nombre": "Momento Inspiración",
@@ -118,7 +165,10 @@ const kits = [
     "imagen": "inspiracion.jpg",
     "descripcion": "Pijama, taza frío/calor, libreta y lapicera.",
     "frase": "Un espacio para tus ideas y sueños.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   },
   {
     "nombre": "Momento Aventura",
@@ -126,6 +176,9 @@ const kits = [
     "imagen": "aventura.jpg",
     "descripcion": "Pijama, antifaz de gel, alhajero, set de manicura y organizador de viaje.",
     "frase": "Para disfrutar cada nueva aventura.",
-    "visible": true
+    "visible": true,
+    "categorias": [
+      "ella"
+    ]
   }
 ];
